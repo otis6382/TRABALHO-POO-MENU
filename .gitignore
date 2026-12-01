@@ -1,0 +1,7 @@
+bin/
+estoque.db
+*.class
+
+bin/
+*.class
+*.db
